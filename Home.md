@@ -11,3 +11,4 @@
 1. [Update model prediction with text and an image](https://github.com/katiehouse/django-tutorial/wiki/10.-Update-model-prediction-with-text-and-an-image)
 1. [Define the SQLite Database Schema](https://github.com/katiehouse/django-tutorial/wiki/11.-Define-the-SQLite-Database-Schema)
 1. [Use admin mode to see edit database](https://github.com/katiehouse/django-tutorial/wiki/12.-Use-admin-mode-to-see-edit-database)
+1. [Save Prediction data to SQLite database](https://github.com/katiehouse/django-scikit-learn-tutorial/wiki/13.-Save-prediction-data-to-SQLite-database)
