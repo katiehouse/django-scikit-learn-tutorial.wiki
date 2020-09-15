@@ -1,5 +1,5 @@
 **[Tutorial](https://github.com/katiehouse/django-tutorial/wiki):**
-1. Install Django
+1. [Install Django](https://github.com/katiehouse/django-tutorial/wiki/1.-Install-Django)
 1. [Create Django Project](https://github.com/katiehouse/django-tutorial/wiki/2.-Create-Django-Project)
 1. [Run your project for the first time](https://github.com/katiehouse/django-tutorial/wiki/3.-Run-your-project-for-the-first-time)
 1. [Create a Django App](https://github.com/katiehouse/django-tutorial/wiki/4.-Create-a-Django-App)
