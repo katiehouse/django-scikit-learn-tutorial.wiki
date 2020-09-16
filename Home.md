@@ -1,3 +1,5 @@
+Welcome to the Scikit-learn Django tutorial! Go to step 1 to get started. 
+
 **[Tutorial](https://github.com/katiehouse/django-tutorial/wiki):**
 1. [Install Django](https://github.com/katiehouse/django-tutorial/wiki/1.-Install-Django)
 1. [Create Django Project](https://github.com/katiehouse/django-tutorial/wiki/2.-Create-Django-Project)
